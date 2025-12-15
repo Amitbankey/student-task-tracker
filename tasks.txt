@@ -4,3 +4,7 @@
 -Now daily make changes in this file and Learn
 Completed Tasks:
 - Learn Git basics
+Task Priorities:
+- High
+- Medium
+- Low
