@@ -2,3 +2,5 @@
 -Practice daily
 -Do not miss by any chance
 -Now daily make changes in this file and Learn
+Completed Tasks:
+- Learn Git basics
